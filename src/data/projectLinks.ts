@@ -10,9 +10,9 @@ export const PROJECTS = [
         href: "https://github.com/OctoBanon-Main/zigzag",
     },
     {
-        text: "Rasen Archive",
-        description: "A archive format and asset packaging library",
-        href: "https://github.com/OctoBanon-Main/rasen-archive",
+        text: "Kura",
+        description: "A Rust library and CLI for chunk-based game asset archives",
+        href: "https://github.com/OctoBanon-Main/kura",
     },
     { text: "Homepage", description: "This website where you are", href: "https://github.com/OctoBanon-Main/website" },
 ];
